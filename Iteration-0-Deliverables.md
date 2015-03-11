@@ -16,12 +16,12 @@ Some measure of credibility of users who are reviewing a business perhaps in the
 Use of integrated Google Maps API to create a map of registered businesses on the application. 
 Social network integration to make Raaye the gold standard of classified business reviews.
 
-- Sketches/Lo fi mockups and simple description of first couple of stories
 The first story:
 The potential customer wanted easy to use UI, with everything happening within “2 to 3 clicks.” This wasn’t as SMART as we hoped, so we decided to dig a bit deeper. After much discussion we came up with the user story: “The UI (and website as a whole) needs to focus on the main idea, with the user logging in their reviews inside 10-15 mins.”
 As a User 
 I would like to log into my review within 10-15 mins
 So that I could save time, visit often and recommend to others.
+
 
 The second story: 
 The second story focused on features. The customer wanted the website to “not only be a reviewing website, but encompass other things like “making profiles, suggestions of related businesses and favorites section etc.” Again after much refining, we came up with a SMART user story: “The website should incorporate profile making capability by the next meeting and build a fast search and suggestions engine after that.” 
