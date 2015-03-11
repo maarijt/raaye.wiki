@@ -2,12 +2,15 @@ Interviews:
 http://1drv.ms/1NKAA2f
 
 • Two sentences about what they do
+
 Most of our interviewed customers were students or TAs. We also visited some of the businesses we had access to and interviewed their owners/managers. We also interviewed an instructor to get their technical feedback a customer.
 
 • A paragraph about the problem they want solved
+
 Our users who are also going to be our application’s customers mainly expressed the need to have a reliable reviewing service which was void of fake publicity or targeted defamation. They wanted some ay to have positive user customer feedback made public but were skeptic about the hypothetical situation in which they registered their own business (if they owned one) to our application and have it reviewed. They saw it as possibly doing more harm than good if one bad review got the ball rolling.
  
 • A paragraph about what they think they would like you to develop for them
+
 Of course, majority of the potential users did see the potential of Raaye as a business boomer. They saw prospect in the application and suggested these features be developed:
 User identification to rule out anonymous badmouthing
 Business verification to make sure the profile of a specific business is created and owned by the owner himself, not some impostor. 
